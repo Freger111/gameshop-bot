@@ -50,13 +50,11 @@ YOOKASSA_SHOP_ID = os.environ.get("YOOKASSA_SHOP_ID", "")
 YOOKASSA_SECRET = os.environ.get("YOOKASSA_SECRET", "")
 RETURN_URL = os.environ.get("RETURN_URL", "")
 
-FREEKASSA_ID = os.environ.get("FREEKASSA_ID", "78267")
-FREEKASSA_SECRET = os.environ.get("FREEKASSA_SECRET",
-                                  "3f0599253f323bec45c1194c52c7eff6")
+FREEKASSA_ID = os.environ.get("FREEKASSA_ID", "")
+FREEKASSA_SECRET = os.environ.get("FREEKASSA_SECRET", "")
 
 # FoxReload — оптовый поставщик цифровых товаров (дропшиппинг по API)
-FOXRELOAD_API_KEY = os.environ.get("FOXRELOAD_API_KEY",
-                                   "dmk_EskVw6dxJENuttCjEDCKSm_XMq92UYOS6Bv5KTVcAgw")
+FOXRELOAD_API_KEY = os.environ.get("FOXRELOAD_API_KEY", "")
 
 # Партнёрка Digiseller: продажа чужих цифровых товаров со своей витрины
 DIGISELLER_SELLER_ID = os.environ.get("DIGISELLER_SELLER_ID", "")
